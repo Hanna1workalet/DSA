@@ -170,4 +170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0978-longest-turbulent-subarray](https://github.com/Hanna1workalet/DSA/tree/master/0978-longest-turbulent-subarray) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Hanna1workalet/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Hanna1workalet/DSA/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Hanna1workalet/DSA/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
